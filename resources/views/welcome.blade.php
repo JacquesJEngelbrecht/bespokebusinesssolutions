@@ -6,6 +6,11 @@
         <meta name="csrf-token" content="{{ csrf_token() }}">
         <title>Bespoke Business Solutions — Custom Software for Business</title>
         <meta name="description" content="Bespoke Business Solutions builds custom software for businesses — internal systems, automation tools, customer platforms, web and mobile apps. Built to fit your business perfectly.">
+        <!-- Favicon -->
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+        <link rel="alternate icon" href="/favicon.ico">
+        <meta name="theme-color" content="#0D1B2A">
+
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
